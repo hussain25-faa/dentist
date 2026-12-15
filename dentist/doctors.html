@@ -1,0 +1,611 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Our Doctors & Specialists | Smile Care Dental Clinic</title>
+  <meta name="description" content="Meet our board-certified dental specialists: Harvard, Columbia, and UCLA educated surgeons specializing in implants, veneers, Invisalign, and painless endodontics.">
+  
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🦷</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;1,400&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ================= TOP BAR ================= -->
+  <div class="top-bar">
+    <div class="container d-flex justify-content-between align-items-center">
+      <div class="d-flex align-items-center">
+        <div class="top-bar-item">
+          <i class="fa-solid fa-location-dot"></i>
+          <span>450 Beverly Hills Medical Plaza, Suite 400, Los Angeles, CA</span>
+        </div>
+        <div class="top-bar-item d-none d-lg-inline-flex">
+          <i class="fa-solid fa-clock"></i>
+          <span>Mon - Sat: 8:00 AM - 7:00 PM | 24/7 Emergency</span>
+        </div>
+      </div>
+      <div class="d-flex align-items-center">
+        <div class="top-bar-item me-3">
+          <i class="fa-solid fa-phone-volume"></i>
+          <a href="tel:+18005557645" class="fw-bold text-white">+1 (800) 555-SMILE</a>
+        </div>
+        <div class="social-links-top">
+          <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+          <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= NAVIGATION ================= -->
+  <nav class="navbar navbar-expand-lg site-navbar sticky-top">
+    <div class="container">
+      <a class="brand-logo" href="index.html">
+        <div class="logo-icon-wrap">
+          <i class="fa-solid fa-tooth"></i>
+        </div>
+        <div class="brand-text">
+          <span class="brand-name">Smile<span>Care</span></span>
+          <span class="brand-tagline">Advanced Dental & Aesthetics</span>
+        </div>
+      </a>
+
+      <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar" aria-controls="mainNavbar" aria-expanded="false" aria-label="Toggle navigation">
+        <i class="fa-solid fa-bars-staggered fs-3 text-dark"></i>
+      </button>
+
+      <div class="collapse navbar-collapse" id="mainNavbar">
+        <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+          <li class="nav-item">
+            <a class="nav-link" href="index.html">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="about.html">About Us</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="services.html">Services & Treatments</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active" href="doctors.html">Our Doctors</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="contact.html">Contact & Location</a>
+          </li>
+        </ul>
+
+        <div class="d-flex align-items-center gap-2">
+          <button class="btn btn-primary-gradient" data-bs-toggle="modal" data-bs-target="#appointmentModal">
+            <i class="fa-regular fa-calendar-check"></i> Book Appointment
+          </button>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ================= SUBPAGE HERO ================= -->
+  <section class="subpage-hero">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-8">
+          <div class="subpage-badge">
+            <i class="fa-solid fa-user-doctor me-1"></i> Board-Certified Clinical Team
+          </div>
+          <h1 class="subpage-title">
+            Meet Our Renowned Dental Surgeons & Specialists
+          </h1>
+          <p class="subpage-desc">
+            Passionate leaders in cosmetic dentistry, implantology, and orthodontics uniting Ivy League medical rigor with gentle, individualized patient care.
+          </p>
+          <div class="breadcrumb-custom">
+            <a href="index.html">Home</a>
+            <i class="fa-solid fa-chevron-right small text-muted"></i>
+            <span>Our Doctors</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= FILTERABLE DOCTORS DIRECTORY ================= -->
+  <section class="py-5 bg-white">
+    <div class="container py-4">
+      
+      <!-- Filter controls -->
+      <div class="text-center mb-5">
+        <span class="section-badge"><i class="fa-solid fa-certificate me-1"></i> Clinical Faculty</span>
+        <h2 class="section-title">Filter by <span>Specialist Expertise</span></h2>
+        
+        <div class="d-flex flex-wrap justify-content-center gap-2 mt-4">
+          <button class="service-filter-btn active" data-filter="all">All Specialists</button>
+          <button class="service-filter-btn" data-filter="implant">Implantology</button>
+          <button class="service-filter-btn" data-filter="cosmetic">Cosmetics & Aesthetics</button>
+          <button class="service-filter-btn" data-filter="ortho">Orthodontics</button>
+          <button class="service-filter-btn" data-filter="endo">Endodontics</button>
+          <button class="service-filter-btn" data-filter="pediatric">Pediatric & Surgery</button>
+        </div>
+      </div>
+
+      <div class="row g-4" id="doctorsGrid">
+        
+        <!-- Doctor 1: Dr. Alexander Sterling -->
+        <div class="col-md-6 col-lg-4 filter-item">
+          <div class="doctor-card" data-category="implant">
+            <div class="doctor-img-wrap">
+              <img src="https://images.unsplash.com/photo-1622253692010-333f2da6031d?auto=format&fit=crop&w=800&q=80" alt="Dr. Alexander Sterling">
+              <div class="doctor-socials">
+                <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#" aria-label="PubMed"><i class="fa-solid fa-book-medical"></i></a>
+              </div>
+            </div>
+            <div class="doctor-info">
+              <span class="doctor-specialty">Founder & Chief Implantologist</span>
+              <h3 class="doctor-name">Dr. Alexander Sterling</h3>
+              <p class="doctor-degrees">DDS, FICOI • Harvard Dental School</p>
+              <p class="text-muted small mb-3">
+                18+ years pioneering computer-guided keyhole implantology and All-on-4 full arch reconstructions. Has successfully placed over 8,500 dental implants with a 99.4% success rate.
+              </p>
+              <div class="mb-3">
+                <span class="badge bg-light text-dark me-1"><i class="fa-regular fa-calendar me-1 text-primary"></i> Mon, Tue, Thu, Fri</span>
+                <span class="badge bg-light text-dark"><i class="fa-solid fa-language me-1 text-primary"></i> English, Spanish</span>
+              </div>
+              <div class="doctor-meta">
+                <span class="fw-bold text-primary"><i class="fa-solid fa-star text-warning"></i> 4.97 (480 reviews)</span>
+                <button class="btn btn-sm btn-primary-gradient px-3 py-2" data-bs-toggle="modal" data-bs-target="#appointmentModal" data-doctor="Dr. Alexander Sterling">Book with Dr. Sterling</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Doctor 2: Dr. Elena Vance -->
+        <div class="col-md-6 col-lg-4 filter-item">
+          <div class="doctor-card" data-category="cosmetic">
+            <div class="doctor-img-wrap">
+              <img src="https://images.unsplash.com/photo-1594824813590-7892b15744f4?auto=format&fit=crop&w=800&q=80" alt="Dr. Elena Vance">
+              <div class="doctor-socials">
+                <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#" aria-label="Portfolio"><i class="fa-solid fa-gem"></i></a>
+              </div>
+            </div>
+            <div class="doctor-info">
+              <span class="doctor-specialty">Co-Founder & Cosmetic Dental Artist</span>
+              <h3 class="doctor-name">Dr. Elena Vance</h3>
+              <p class="doctor-degrees">DMD, AACD • Columbia University</p>
+              <p class="text-muted small mb-3">
+                Renowned for celebrity red-carpet smile makeovers, ultra-thin porcelain veneers, and laser gum contouring. Combines facial symmetry physics with bespoke aesthetic craftsmanship.
+              </p>
+              <div class="mb-3">
+                <span class="badge bg-light text-dark me-1"><i class="fa-regular fa-calendar me-1 text-primary"></i> Mon, Wed, Fri, Sat</span>
+                <span class="badge bg-light text-dark"><i class="fa-solid fa-language me-1 text-primary"></i> English, French</span>
+              </div>
+              <div class="doctor-meta">
+                <span class="fw-bold text-primary"><i class="fa-solid fa-star text-warning"></i> 4.99 (610 reviews)</span>
+                <button class="btn btn-sm btn-primary-gradient px-3 py-2" data-bs-toggle="modal" data-bs-target="#appointmentModal" data-doctor="Dr. Elena Vance">Book with Dr. Vance</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Doctor 3: Dr. Marcus Thorne -->
+        <div class="col-md-6 col-lg-4 filter-item">
+          <div class="doctor-card" data-category="ortho cosmetic">
+            <div class="doctor-img-wrap">
+              <img src="https://images.unsplash.com/photo-1537368910025-700350fe46c7?auto=format&fit=crop&w=800&q=80" alt="Dr. Marcus Thorne">
+              <div class="doctor-socials">
+                <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+              </div>
+            </div>
+            <div class="doctor-info">
+              <span class="doctor-specialty">Director of Orthodontics</span>
+              <h3 class="doctor-name">Dr. Marcus Thorne</h3>
+              <p class="doctor-degrees">DDS, MS • UCLA Orthodontics</p>
+              <p class="text-muted small mb-3">
+                Diamond Top 1% Invisalign provider. Specializes in accelerated, discreet aligner therapy, complex bite corrections, and non-extraction facial balance orthodontics.
+              </p>
+              <div class="mb-3">
+                <span class="badge bg-light text-dark me-1"><i class="fa-regular fa-calendar me-1 text-primary"></i> Tue, Wed, Thu, Sat</span>
+                <span class="badge bg-light text-dark"><i class="fa-solid fa-language me-1 text-primary"></i> English</span>
+              </div>
+              <div class="doctor-meta">
+                <span class="fw-bold text-primary"><i class="fa-solid fa-star text-warning"></i> 4.95 (390 reviews)</span>
+                <button class="btn btn-sm btn-primary-gradient px-3 py-2" data-bs-toggle="modal" data-bs-target="#appointmentModal" data-doctor="Dr. Marcus Thorne">Book with Dr. Thorne</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Doctor 4: Dr. Sarah Jenkins -->
+        <div class="col-md-6 col-lg-4 filter-item">
+          <div class="doctor-card" data-category="pediatric">
+            <div class="doctor-img-wrap">
+              <img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&w=800&q=80" alt="Dr. Sarah Jenkins">
+              <div class="doctor-socials">
+                <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+              </div>
+            </div>
+            <div class="doctor-info">
+              <span class="doctor-specialty">Pediatric & Family Director</span>
+              <h3 class="doctor-name">Dr. Sarah Jenkins</h3>
+              <p class="doctor-degrees">DMD • NYU College of Dentistry</p>
+              <p class="text-muted small mb-3">
+                Dedicated to making dental visits a delightful adventure for kids and adolescents. Trained in sensory-adapted care for children with special healthcare needs and dental anxiety.
+              </p>
+              <div class="mb-3">
+                <span class="badge bg-light text-dark me-1"><i class="fa-regular fa-calendar me-1 text-primary"></i> Mon, Tue, Wed, Fri</span>
+                <span class="badge bg-light text-dark"><i class="fa-solid fa-language me-1 text-primary"></i> English, Spanish</span>
+              </div>
+              <div class="doctor-meta">
+                <span class="fw-bold text-primary"><i class="fa-solid fa-star text-warning"></i> 4.98 (520 reviews)</span>
+                <button class="btn btn-sm btn-primary-gradient px-3 py-2" data-bs-toggle="modal" data-bs-target="#appointmentModal" data-doctor="Dr. Sarah Jenkins">Book with Dr. Jenkins</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Doctor 5: Dr. David Chen -->
+        <div class="col-md-6 col-lg-4 filter-item">
+          <div class="doctor-card" data-category="endo">
+            <div class="doctor-img-wrap">
+              <img src="https://images.unsplash.com/photo-1622902046580-2b47f47f5471?auto=format&fit=crop&w=800&q=80" alt="Dr. David Chen">
+              <div class="doctor-socials">
+                <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                <a href="#" aria-label="Research"><i class="fa-solid fa-microscope"></i></a>
+              </div>
+            </div>
+            <div class="doctor-info">
+              <span class="doctor-specialty">Endodontic Microsurgery</span>
+              <h3 class="doctor-name">Dr. David Chen</h3>
+              <p class="doctor-degrees">DDS, PhD • UPenn Dental Medicine</p>
+              <p class="text-muted small mb-3">
+                Specialist in microscope-guided root canal therapies and apicoectomies. Known for delivering completely painless, tooth-preserving treatments in under 50 minutes.
+              </p>
+              <div class="mb-3">
+                <span class="badge bg-light text-dark me-1"><i class="fa-regular fa-calendar me-1 text-primary"></i> Mon, Thu, Fri, Sat</span>
+                <span class="badge bg-light text-dark"><i class="fa-solid fa-language me-1 text-primary"></i> English, Mandarin</span>
+              </div>
+              <div class="doctor-meta">
+                <span class="fw-bold text-primary"><i class="fa-solid fa-star text-warning"></i> 4.96 (340 reviews)</span>
+                <button class="btn btn-sm btn-primary-gradient px-3 py-2" data-bs-toggle="modal" data-bs-target="#appointmentModal" data-doctor="Dr. David Chen">Book with Dr. Chen</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Doctor 6: Dr. Rachel Adams -->
+        <div class="col-md-6 col-lg-4 filter-item">
+          <div class="doctor-card" data-category="pediatric">
+            <div class="doctor-img-wrap">
+              <img src="https://images.unsplash.com/photo-1594824813590-7892b15744f4?auto=format&fit=crop&w=800&q=80" alt="Dr. Rachel Adams">
+              <div class="doctor-socials">
+                <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                <a href="#" aria-label="Hospital"><i class="fa-solid fa-hospital"></i></a>
+              </div>
+            </div>
+            <div class="doctor-info">
+              <span class="doctor-specialty">Oral & Maxillofacial Surgeon</span>
+              <h3 class="doctor-name">Dr. Rachel Adams</h3>
+              <p class="doctor-degrees">DMD, FACS • Johns Hopkins / Tufts</p>
+              <p class="text-muted small mb-3">
+                Double board-certified maxillofacial surgeon. Master of gentle wisdom teeth removal, PRF bone regeneration grafting, and hospital-grade twilight sleep sedation.
+              </p>
+              <div class="mb-3">
+                <span class="badge bg-light text-dark me-1"><i class="fa-regular fa-calendar me-1 text-primary"></i> Tue, Thu, Sat</span>
+                <span class="badge bg-light text-dark"><i class="fa-solid fa-language me-1 text-primary"></i> English, German</span>
+              </div>
+              <div class="doctor-meta">
+                <span class="fw-bold text-primary"><i class="fa-solid fa-star text-warning"></i> 4.98 (415 reviews)</span>
+                <button class="btn btn-sm btn-primary-gradient px-3 py-2" data-bs-toggle="modal" data-bs-target="#appointmentModal" data-doctor="Dr. Rachel Adams">Book with Dr. Adams</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CONTINUING EDUCATION & RIGOR ================= -->
+  <section class="py-5" style="background-color: var(--light-bg);">
+    <div class="container py-4">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-6">
+          <span class="section-badge"><i class="fa-solid fa-graduation-cap me-1"></i> Continuous Excellence</span>
+          <h2 class="section-title">250+ Hours of Annual <span>Clinical Training</span></h2>
+          <p class="lead text-dark fw-medium">
+            Dentistry evolves at lightning speed. We stay years ahead of ordinary clinical standards.
+          </p>
+          <p>
+            While state boards require only 25 continuing education hours per year, every specialist at Smile Care commits to over 250 hours of intensive masterclasses, robotic surgery symposiums, and aesthetic workshops across Switzerland, Germany, and the United States.
+          </p>
+          <div class="row g-3 mt-3">
+            <div class="col-sm-6">
+              <div class="p-3 bg-white rounded-3 shadow-sm border">
+                <h3 class="fw-bold text-primary mb-1">45+</h3>
+                <small class="text-muted">International Keynotes</small>
+              </div>
+            </div>
+            <div class="col-sm-6">
+              <div class="p-3 bg-white rounded-3 shadow-sm border">
+                <h3 class="fw-bold text-primary mb-1">28</h3>
+                <small class="text-muted">Published Peer Research</small>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-6">
+          <div class="p-4 p-md-5 rounded-4 shadow-lg text-white" style="background: linear-gradient(135deg, #091222 0%, #0369a1 100%);">
+            <i class="fa-solid fa-quote-left fs-1 text-info mb-3"></i>
+            <h4 class="text-white font-display fst-italic mb-4" style="line-height: 1.6;">
+              "True dental artistry is never about imposing an artificial mold; it is about harmonizing health, facial balance, and the genuine joy that lights up a person's life."
+            </h4>
+            <div class="d-flex align-items-center gap-3">
+              <img src="https://images.unsplash.com/photo-1622253692010-333f2da6031d?auto=format&fit=crop&w=150&q=80" alt="Dr. Alexander Sterling" class="rounded-circle border border-2 border-white" style="width: 60px; height: 60px; object-fit: cover;">
+              <div>
+                <h5 class="text-white mb-0">Dr. Alexander Sterling & Dr. Elena Vance</h5>
+                <small class="text-info">Co-Founders, Smile Care Dental Clinic</small>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CTA BANNER ================= -->
+  <div class="container my-5">
+    <div class="cta-banner-section">
+      <div class="row align-items-center">
+        <div class="col-lg-8">
+          <span class="badge bg-white text-primary px-3 py-2 rounded-pill fw-bold text-uppercase mb-3">Meet Your Doctor</span>
+          <h2 class="cta-title">Schedule a Personal 1-on-1 Consultation Today</h2>
+          <p class="cta-subtitle">Our specialists take the time to listen, examine, and craft a bespoke roadmap for your oral health.</p>
+          <div class="d-flex flex-wrap gap-3">
+            <button class="btn btn-secondary-white" data-bs-toggle="modal" data-bs-target="#appointmentModal">
+              <i class="fa-solid fa-calendar-check"></i> Choose Your Doctor & Book
+            </button>
+            <a href="tel:+18005557645" class="btn btn-outline-light rounded-pill px-4 py-3 fw-bold">
+              <i class="fa-solid fa-phone"></i> Call +1 (800) 555-SMILE
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= SITE FOOTER ================= -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="row g-4">
+        
+        <div class="col-lg-4 col-md-6">
+          <div class="brand-logo mb-3">
+            <div class="logo-icon-wrap">
+              <i class="fa-solid fa-tooth"></i>
+            </div>
+            <div class="brand-text">
+              <span class="brand-name text-white">Smile<span class="text-primary">Care</span></span>
+              <span class="brand-tagline">Advanced Dental & Aesthetics</span>
+            </div>
+          </div>
+          <p class="text-muted pe-lg-4">
+            Smile Care is a distinguished dental clinic blending surgical excellence, pain-free technologies, and boutique patient comfort for lifetime oral health and aesthetic radiance.
+          </p>
+          <div class="social-links-top mt-3">
+            <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+            <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          </div>
+        </div>
+
+        <div class="col-lg-2 col-md-6 col-6">
+          <h4 class="footer-widget-title">Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="index.html"><i class="fa-solid fa-chevron-right text-primary"></i> Home</a></li>
+            <li><a href="about.html"><i class="fa-solid fa-chevron-right text-primary"></i> About Our Clinic</a></li>
+            <li><a href="services.html"><i class="fa-solid fa-chevron-right text-primary"></i> Treatments</a></li>
+            <li><a href="doctors.html"><i class="fa-solid fa-chevron-right text-primary"></i> Specialists</a></li>
+            <li><a href="contact.html"><i class="fa-solid fa-chevron-right text-primary"></i> Contact & Map</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-3 col-md-6 col-6">
+          <h4 class="footer-widget-title">Treatments</h4>
+          <ul class="footer-links">
+            <li><a href="services.html"><i class="fa-solid fa-chevron-right text-primary"></i> Porcelain Veneers</a></li>
+            <li><a href="services.html"><i class="fa-solid fa-chevron-right text-primary"></i> Guided Implants</a></li>
+            <li><a href="services.html"><i class="fa-solid fa-chevron-right text-primary"></i> Invisalign® Clear</a></li>
+            <li><a href="services.html"><i class="fa-solid fa-chevron-right text-primary"></i> Zoom Whitening</a></li>
+            <li><a href="services.html"><i class="fa-solid fa-chevron-right text-primary"></i> Root Canal Endodontics</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-3 col-md-6">
+          <h4 class="footer-widget-title">Contact & Location</h4>
+          <div class="footer-contact-item">
+            <i class="fa-solid fa-location-dot"></i>
+            <span>450 Beverly Hills Medical Plaza, Suite 400, Los Angeles, CA</span>
+          </div>
+          <div class="footer-contact-item">
+            <i class="fa-solid fa-phone"></i>
+            <span>+1 (800) 555-SMILE / (310) 555-0199</span>
+          </div>
+          <div class="footer-contact-item">
+            <i class="fa-solid fa-clock"></i>
+            <span>Mon - Sat: 8:00 AM - 7:00 PM<br>Sunday: Emergency On-Call</span>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="footer-bottom d-flex flex-column flex-md-row justify-content-between align-items-center">
+        <p class="mb-md-0 text-muted">© 2026 Smile Care Dental Clinic. All Rights Reserved. Designed with Clinical Precision.</p>
+        <div class="d-flex gap-3">
+          <a href="#" class="text-muted small">Privacy Policy</a>
+          <a href="#" class="text-muted small">Terms of Service</a>
+          <a href="#" class="text-muted small">HIPAA Compliance</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ================= FLOATING ACTION BUTTONS ================= -->
+  <div class="floating-actions">
+    <a href="https://wa.me/18005557645" target="_blank" class="float-btn float-whatsapp" title="Chat on WhatsApp" aria-label="WhatsApp Chat">
+      <i class="fa-brands fa-whatsapp"></i>
+    </a>
+    <button class="float-btn float-top" title="Back to top" aria-label="Back to Top">
+      <i class="fa-solid fa-arrow-up"></i>
+    </button>
+  </div>
+
+  <!-- ================= APPOINTMENT MODAL ================= -->
+  <div class="modal fade modal-custom" id="appointmentModal" tabindex="-1" aria-labelledby="appointmentModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content">
+        <div class="modal-header">
+          <div>
+            <h5 class="modal-title" id="appointmentModalLabel"><i class="fa-solid fa-calendar-check text-info me-2"></i> Book Your Dental Appointment</h5>
+            <small class="text-white-50">Reserve your priority consultation with our dental team</small>
+          </div>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <form class="appointment-form" id="doctorsAppointmentForm">
+            <div class="row g-3">
+              <div class="col-md-6">
+                <label class="form-label">Full Name *</label>
+                <div class="input-group">
+                  <span class="input-group-text"><i class="fa-regular fa-user"></i></span>
+                  <input type="text" class="form-control" name="patient_name" placeholder="John Doe" required>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <label class="form-label">Phone Number *</label>
+                <div class="input-group">
+                  <span class="input-group-text"><i class="fa-solid fa-phone"></i></span>
+                  <input type="tel" class="form-control" name="patient_phone" placeholder="+1 (555) 000-0000" required>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <label class="form-label">Email Address *</label>
+                <div class="input-group">
+                  <span class="input-group-text"><i class="fa-regular fa-envelope"></i></span>
+                  <input type="email" class="form-control" name="patient_email" placeholder="john@example.com" required>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <label class="form-label">Select Specialist</label>
+                <select class="form-select" name="doctor_choice" id="modalDoctorSelect">
+                  <option value="Any Specialist">Any Available Doctor</option>
+                  <option value="Dr. Alexander Sterling">Dr. Alexander Sterling (Implantologist)</option>
+                  <option value="Dr. Elena Vance">Dr. Elena Vance (Cosmetic Surgeon)</option>
+                  <option value="Dr. Marcus Thorne">Dr. Marcus Thorne (Orthodontist)</option>
+                  <option value="Dr. Sarah Jenkins">Dr. Sarah Jenkins (Pediatric Dentist)</option>
+                  <option value="Dr. David Chen">Dr. David Chen (Endodontist)</option>
+                  <option value="Dr. Rachel Adams">Dr. Rachel Adams (Oral Surgeon)</option>
+                </select>
+              </div>
+              <div class="col-md-6">
+                <label class="form-label">Treatment Type *</label>
+                <select class="form-select" name="service_choice" id="modalServiceSelect" required>
+                  <option value="General Consultation">General Checkup & Consultation</option>
+                  <option value="Porcelain Veneers">Porcelain Veneers / Smile Makeover</option>
+                  <option value="Dental Implants">Dental Implants (3D Guided)</option>
+                  <option value="Invisalign & Orthodontics">Invisalign® Clear Aligners</option>
+                  <option value="Teeth Whitening">Zoom Laser Teeth Whitening</option>
+                  <option value="CEREC Same-Day Crowns">CEREC Same-Day Ceramic Crowns</option>
+                  <option value="Root Canal Therapy">Root Canal / Endodontics</option>
+                  <option value="Wisdom Teeth & Oral Surgery">Wisdom Teeth & Oral Surgery</option>
+                  <option value="Emergency Dental Pain">Urgent Emergency Dental Pain</option>
+                </select>
+              </div>
+              <div class="col-md-6">
+                <label class="form-label">Preferred Date *</label>
+                <input type="date" class="form-control" name="preferred_date" id="modalDateSelect" min="2026-11-03" required>
+              </div>
+              <div class="col-12">
+                <label class="form-label">Preferred Time Window</label>
+                <div class="row g-2">
+                  <div class="col-4">
+                    <button type="button" class="time-slot-btn active">09:00 AM - 12:00 PM</button>
+                  </div>
+                  <div class="col-4">
+                    <button type="button" class="time-slot-btn">01:00 PM - 04:00 PM</button>
+                  </div>
+                  <div class="col-4">
+                    <button type="button" class="time-slot-btn">04:00 PM - 07:00 PM</button>
+                  </div>
+                </div>
+                <input type="hidden" name="time_slot" id="selectedTimeSlot" value="09:00 AM - 12:00 PM">
+              </div>
+              <div class="col-12">
+                <label class="form-label">Special Notes / Goals</label>
+                <textarea class="form-control" name="patient_notes" rows="2" placeholder="Tell us about your expectations..."></textarea>
+              </div>
+              <div class="col-12 text-end pt-2">
+                <button type="button" class="btn btn-secondary-white me-2" data-bs-dismiss="modal">Cancel</button>
+                <button type="submit" class="btn btn-primary-gradient px-4">
+                  <i class="fa-solid fa-check"></i> Confirm Reservation
+                </button>
+              </div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= SUCCESS CONFIRMATION MODAL ================= -->
+  <div class="modal fade modal-custom" id="successConfirmationModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content text-center p-4">
+        <div class="modal-body">
+          <div class="mb-3">
+            <div class="badge-icon-circ bg-success text-white mx-auto" style="width: 72px; height: 72px; font-size: 2rem;">
+              <i class="fa-solid fa-check"></i>
+            </div>
+          </div>
+          <h3 class="fw-bold text-dark mb-2">Appointment Reserved!</h3>
+          <p class="text-muted">
+            Thank you, <strong id="confPatientName" class="text-dark">Patient</strong>! Your dental consultation with <strong id="confDoctorName" class="text-dark">Specialist</strong> on <strong id="confDate" class="text-dark">Date</strong> has been received.
+          </p>
+          <div class="bg-light p-3 rounded-3 mb-4 text-start small">
+            <div class="d-flex justify-content-between mb-1">
+              <span class="text-muted">Status:</span>
+              <span class="badge bg-success">Confirmed</span>
+            </div>
+            <div class="d-flex justify-content-between mb-1">
+              <span class="text-muted">Location:</span>
+              <span class="fw-bold">Beverly Hills Medical Plaza</span>
+            </div>
+            <div class="d-flex justify-content-between">
+              <span class="text-muted">Coordinator Contact:</span>
+              <span class="fw-bold">+1 (800) 555-SMILE</span>
+            </div>
+          </div>
+          <button type="button" class="btn btn-primary-gradient w-100" data-bs-dismiss="modal">Done & Return</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- Main Script -->
+  <script src="js/main.js"></script>
+</body>
+</html>

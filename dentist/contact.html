@@ -1,0 +1,658 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact & Book Appointment | Smile Care Dental Clinic</title>
+  <meta name="description" content="Contact Smile Care in Beverly Hills. Book your dental consultation online, find directions, phone numbers, parking info, and clinic operating hours.">
+  
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🦷</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;1,400&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ================= TOP BAR ================= -->
+  <div class="top-bar">
+    <div class="container d-flex justify-content-between align-items-center">
+      <div class="d-flex align-items-center">
+        <div class="top-bar-item">
+          <i class="fa-solid fa-location-dot"></i>
+          <span>450 Beverly Hills Medical Plaza, Suite 400, Los Angeles, CA</span>
+        </div>
+        <div class="top-bar-item d-none d-lg-inline-flex">
+          <i class="fa-solid fa-clock"></i>
+          <span>Mon - Sat: 8:00 AM - 7:00 PM | 24/7 Emergency</span>
+        </div>
+      </div>
+      <div class="d-flex align-items-center">
+        <div class="top-bar-item me-3">
+          <i class="fa-solid fa-phone-volume"></i>
+          <a href="tel:+18005557645" class="fw-bold text-white">+1 (800) 555-SMILE</a>
+        </div>
+        <div class="social-links-top">
+          <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+          <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= NAVIGATION ================= -->
+  <nav class="navbar navbar-expand-lg site-navbar sticky-top">
+    <div class="container">
+      <a class="brand-logo" href="index.html">
+        <div class="logo-icon-wrap">
+          <i class="fa-solid fa-tooth"></i>
+        </div>
+        <div class="brand-text">
+          <span class="brand-name">Smile<span>Care</span></span>
+          <span class="brand-tagline">Advanced Dental & Aesthetics</span>
+        </div>
+      </a>
+
+      <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar" aria-controls="mainNavbar" aria-expanded="false" aria-label="Toggle navigation">
+        <i class="fa-solid fa-bars-staggered fs-3 text-dark"></i>
+      </button>
+
+      <div class="collapse navbar-collapse" id="mainNavbar">
+        <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+          <li class="nav-item">
+            <a class="nav-link" href="index.html">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="about.html">About Us</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="services.html">Services & Treatments</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="doctors.html">Our Doctors</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active" href="contact.html">Contact & Location</a>
+          </li>
+        </ul>
+
+        <div class="d-flex align-items-center gap-2">
+          <button class="btn btn-primary-gradient" data-bs-toggle="modal" data-bs-target="#appointmentModal">
+            <i class="fa-regular fa-calendar-check"></i> Book Appointment
+          </button>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ================= SUBPAGE HERO ================= -->
+  <section class="subpage-hero">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-8">
+          <div class="subpage-badge">
+            <i class="fa-solid fa-map-location-dot me-1"></i> Patient Concierge & Booking
+          </div>
+          <h1 class="subpage-title">
+            Contact Us & Reserve Your Consultation
+          </h1>
+          <p class="subpage-desc">
+            Conveniently located in Beverly Hills with private valet parking. We are ready to answer your questions and arrange your seamless dental visit.
+          </p>
+          <div class="breadcrumb-custom">
+            <a href="index.html">Home</a>
+            <i class="fa-solid fa-chevron-right small text-muted"></i>
+            <span>Contact & Location</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CONTACT CARDS (3 COLUMNS) ================= -->
+  <section class="py-5 bg-white">
+    <div class="container py-4">
+      <div class="row g-4">
+        
+        <!-- Card 1: Location -->
+        <div class="col-md-4">
+          <div class="contact-info-card text-center">
+            <div class="contact-icon-bubble">
+              <i class="fa-solid fa-location-dot"></i>
+            </div>
+            <h4 class="contact-card-title">Our Location</h4>
+            <p class="text-muted mb-2">
+              450 Beverly Hills Medical Plaza<br>Suite 400, Los Angeles, CA 90210
+            </p>
+            <span class="badge bg-light text-primary border mb-3">Free Valet Parking</span>
+            <div>
+              <a href="#mapSection" class="btn btn-sm btn-outline-custom">View Map & Directions</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 2: Phone & Emergency -->
+        <div class="col-md-4">
+          <div class="contact-info-card text-center">
+            <div class="contact-icon-bubble">
+              <i class="fa-solid fa-phone-volume"></i>
+            </div>
+            <h4 class="contact-card-title">Call Our Concierge</h4>
+            <p class="text-muted mb-1">
+              General: <strong class="text-dark">+1 (800) 555-7645</strong>
+            </p>
+            <p class="text-muted mb-2">
+              VIP Desk: <strong class="text-dark">+1 (310) 555-0199</strong>
+            </p>
+            <span class="badge bg-danger-subtle text-danger border mb-3">24/7 Emergency Line</span>
+            <div>
+              <a href="tel:+18005557645" class="btn btn-sm btn-primary-gradient">Call Directly Now</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 3: Operating Hours & Email -->
+        <div class="col-md-4">
+          <div class="contact-info-card text-center">
+            <div class="contact-icon-bubble">
+              <i class="fa-solid fa-clock"></i>
+            </div>
+            <h4 class="contact-card-title">Clinic Hours & Email</h4>
+            <p class="text-muted mb-1">
+              Mon - Fri: <strong>8:00 AM - 7:00 PM</strong><br>
+              Saturday: <strong>9:00 AM - 5:00 PM</strong>
+            </p>
+            <p class="text-muted mb-2">
+              Email: <a href="mailto:care@smilecaredental.com" class="text-primary">care@smilecaredental.com</a>
+            </p>
+            <div>
+              <a href="mailto:care@smilecaredental.com" class="btn btn-sm btn-outline-custom">Send Email</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= COMPREHENSIVE ON-PAGE BOOKING SYSTEM ================= -->
+  <section class="py-5" style="background-color: var(--light-bg);">
+    <div class="container py-4">
+      <div class="row g-5 align-items-center">
+        
+        <!-- Left: Interactive Form -->
+        <div class="col-lg-7">
+          <div class="booking-form-wrapper">
+            <span class="section-badge"><i class="fa-solid fa-calendar-days me-1"></i> Instant Reservation</span>
+            <h2 class="section-title mb-4">Book Your Appointment <span>With Ease</span></h2>
+            
+            <form class="appointment-form" id="contactBookingForm">
+              <div class="row g-3">
+                
+                <div class="col-md-6">
+                  <label class="form-label">Full Name *</label>
+                  <div class="input-group">
+                    <span class="input-group-text"><i class="fa-regular fa-user"></i></span>
+                    <input type="text" class="form-control" name="patient_name" placeholder="John Doe" required>
+                  </div>
+                </div>
+
+                <div class="col-md-6">
+                  <label class="form-label">Phone Number *</label>
+                  <div class="input-group">
+                    <span class="input-group-text"><i class="fa-solid fa-phone"></i></span>
+                    <input type="tel" class="form-control" name="patient_phone" placeholder="+1 (555) 000-0000" required>
+                  </div>
+                </div>
+
+                <div class="col-md-6">
+                  <label class="form-label">Email Address *</label>
+                  <div class="input-group">
+                    <span class="input-group-text"><i class="fa-regular fa-envelope"></i></span>
+                    <input type="email" class="form-control" name="patient_email" placeholder="john@example.com" required>
+                  </div>
+                </div>
+
+                <div class="col-md-6">
+                  <label class="form-label">Patient Status</label>
+                  <select class="form-select" name="patient_status">
+                    <option value="New Patient">New Patient (First Visit)</option>
+                    <option value="Existing Patient">Existing Patient</option>
+                  </select>
+                </div>
+
+                <div class="col-md-6">
+                  <label class="form-label">Select Specialist Doctor</label>
+                  <select class="form-select" name="doctor_choice" id="contactDoctorSelect">
+                    <option value="Any Specialist">Any Available Doctor</option>
+                    <option value="Dr. Alexander Sterling">Dr. Alexander Sterling (Implantologist)</option>
+                    <option value="Dr. Elena Vance">Dr. Elena Vance (Cosmetic Surgeon)</option>
+                    <option value="Dr. Marcus Thorne">Dr. Marcus Thorne (Orthodontist)</option>
+                    <option value="Dr. Sarah Jenkins">Dr. Sarah Jenkins (Pediatric Dentist)</option>
+                    <option value="Dr. David Chen">Dr. David Chen (Endodontist)</option>
+                    <option value="Dr. Rachel Adams">Dr. Rachel Adams (Oral Surgeon)</option>
+                  </select>
+                </div>
+
+                <div class="col-md-6">
+                  <label class="form-label">Treatment or Concern *</label>
+                  <select class="form-select" name="service_choice" id="contactServiceSelect" required>
+                    <option value="General Consultation">Comprehensive Exam & 3D Scan</option>
+                    <option value="Porcelain Veneers">Porcelain Veneers / Makeover</option>
+                    <option value="Dental Implants">Dental Implants (3D Guided)</option>
+                    <option value="Invisalign & Orthodontics">Invisalign Clear Aligners</option>
+                    <option value="Teeth Whitening">Zoom Laser Teeth Whitening</option>
+                    <option value="CEREC Same-Day Crowns">CEREC Same-Day Ceramic Crowns</option>
+                    <option value="Root Canal Therapy">Pain-Free Root Canal</option>
+                    <option value="Wisdom Teeth & Oral Surgery">Wisdom Teeth / Oral Surgery</option>
+                    <option value="Emergency Care">Urgent Emergency Dental Pain</option>
+                  </select>
+                </div>
+
+                <div class="col-md-6">
+                  <label class="form-label">Preferred Date *</label>
+                  <input type="date" class="form-control" name="preferred_date" min="2026-11-03" required>
+                </div>
+
+                <div class="col-md-6">
+                  <label class="form-label">Dental Insurance (Optional)</label>
+                  <input type="text" class="form-control" name="patient_insurance" placeholder="e.g. Delta Dental, MetLife, Cigna...">
+                </div>
+
+                <div class="col-12">
+                  <label class="form-label">Select Preferred Time Window</label>
+                  <div class="row g-2">
+                    <div class="col-4">
+                      <button type="button" class="time-slot-btn active">08:00 AM - 11:30 AM</button>
+                    </div>
+                    <div class="col-4">
+                      <button type="button" class="time-slot-btn">12:00 PM - 03:30 PM</button>
+                    </div>
+                    <div class="col-4">
+                      <button type="button" class="time-slot-btn">04:00 PM - 07:00 PM</button>
+                    </div>
+                  </div>
+                  <input type="hidden" name="time_slot" value="08:00 AM - 11:30 AM">
+                </div>
+
+                <div class="col-12">
+                  <label class="form-label">Do you experience dental anxiety or specific sensitivity?</label>
+                  <textarea class="form-control" name="patient_notes" rows="2" placeholder="Let us know your preferences so we can customize your comfort experience..."></textarea>
+                </div>
+
+                <div class="col-12 mt-3">
+                  <button type="submit" class="btn btn-primary-gradient w-100 py-3 fs-6">
+                    <i class="fa-solid fa-calendar-check me-2"></i> Confirm Your Priority Appointment
+                  </button>
+                  <p class="text-center text-muted small mt-2 mb-0">
+                    <i class="fa-solid fa-lock me-1 text-primary"></i> 100% HIPAA Compliant & Secure. No fees charged until your visit.
+                  </p>
+                </div>
+
+              </div>
+            </form>
+          </div>
+        </div>
+
+        <!-- Right: What to Expect On Your First Visit -->
+        <div class="col-lg-5">
+          <div class="p-4 p-md-5 rounded-4 bg-white shadow-sm border border-light">
+            <span class="badge bg-primary text-white px-3 py-2 rounded-pill fw-bold text-uppercase mb-3">Patient Journey</span>
+            <h3 class="fw-bold text-dark mb-4">What to Expect on Your First Visit</h3>
+
+            <div class="d-flex gap-3 mb-4">
+              <div class="badge-icon-circ bg-primary-subtle text-primary flex-shrink-0" style="width: 46px; height: 46px; font-size: 1.1rem;">
+                1
+              </div>
+              <div>
+                <h5 class="fw-bold text-dark mb-1">Warm Welcome & Beverage</h5>
+                <p class="text-muted small mb-0">Enjoy our boutique relaxation lounge with artisan herbal tea or alkaline water while our coordinator prepares your private suite.</p>
+              </div>
+            </div>
+
+            <div class="d-flex gap-3 mb-4">
+              <div class="badge-icon-circ bg-primary-subtle text-primary flex-shrink-0" style="width: 46px; height: 46px; font-size: 1.1rem;">
+                2
+              </div>
+              <div>
+                <h5 class="fw-bold text-dark mb-1">Comprehensive 3D Diagnostics</h5>
+                <p class="text-muted small mb-0">Low-radiation 3D CBCT digital imaging and 60-second intraoral camera scans. You see exactly what the doctor sees.</p>
+              </div>
+            </div>
+
+            <div class="d-flex gap-3 mb-4">
+              <div class="badge-icon-circ bg-primary-subtle text-primary flex-shrink-0" style="width: 46px; height: 46px; font-size: 1.1rem;">
+                3
+              </div>
+              <div>
+                <h5 class="fw-bold text-dark mb-1">1-on-1 Specialist Exam</h5>
+                <p class="text-muted small mb-0">A calm, thorough conversation with your chosen doctor discussing your oral health, cosmetic desires, and comfort preferences.</p>
+              </div>
+            </div>
+
+            <div class="d-flex gap-3">
+              <div class="badge-icon-circ bg-primary-subtle text-primary flex-shrink-0" style="width: 46px; height: 46px; font-size: 1.1rem;">
+                4
+              </div>
+              <div>
+                <h5 class="fw-bold text-dark mb-1">Transparent Roadmap</h5>
+                <p class="text-muted small mb-0">An itemized treatment plan with clear timelines, insurance verification, and zero surprise billing guarantees.</p>
+              </div>
+            </div>
+
+            <div class="mt-4 p-3 bg-light rounded-3 border">
+              <div class="d-flex align-items-center gap-3">
+                <i class="fa-solid fa-square-parking text-primary fs-3"></i>
+                <div class="small">
+                  <strong>Complimentary Valet Parking:</strong> Enter through the North Medical Plaza driveway; our attendants handle everything.
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= INTERACTIVE GOOGLE MAP & LOCATION ================= -->
+  <section class="py-5 bg-white" id="mapSection">
+    <div class="container py-4">
+      <div class="text-center mb-4">
+        <span class="section-badge"><i class="fa-solid fa-compass me-1"></i> Directions & Surroundings</span>
+        <h2 class="section-title">Find Us in <span>Beverly Hills, CA</span></h2>
+        <p class="section-subtitle">Located minutes from Rodeo Drive and Wilshire Blvd, with direct elevator access to our 4th-floor surgical suites.</p>
+      </div>
+
+      <div class="map-container">
+        <!-- Interactive High-Clarity Google Maps Embed -->
+        <iframe 
+          title="Smile Care Dental Clinic Location Map"
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d13222.091720379435!2d-118.4116453664726!3d34.06892185934149!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x80c2bc04d6d147ab%3A0xd6c7c379cdad1e80!2sBeverly%20Hills%2C%20CA%2090210!5e0!3m2!1sen!2sus!4v1700000000000!5m2!1sen!2sus" 
+          width="100%" 
+          height="450" 
+          style="border:0;" 
+          allowfullscreen="" 
+          loading="lazy" 
+          referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= EMERGENCY DENTAL PROTOCOL ================= -->
+  <section class="py-5" style="background-color: var(--light-bg);">
+    <div class="container py-4">
+      <div class="row align-items-center g-5">
+        
+        <div class="col-lg-6">
+          <span class="badge bg-danger text-white px-3 py-2 rounded-pill fw-bold text-uppercase mb-3">
+            <i class="fa-solid fa-triangle-exclamation me-1"></i> Urgent Emergency Protocol
+          </span>
+          <h2 class="section-title">Experiencing Acute Dental Pain <span>Right Now?</span></h2>
+          <p class="lead text-dark fw-medium">
+            We reserve dedicated emergency slots every single day for same-day relief.
+          </p>
+          <p>
+            Dental trauma or excruciating toothaches cannot wait. If you have a knocked-out tooth, acute abscess swelling, broken tooth, or lost crown, call our 24/7 hotline immediately for instructions and priority triage.
+          </p>
+          <div class="d-flex align-items-center gap-3 mt-4">
+            <a href="tel:+18005557645" class="btn btn-danger btn-lg rounded-pill px-4 py-3 shadow">
+              <i class="fa-solid fa-phone me-2"></i> Call Emergency: +1 (800) 555-SMILE
+            </a>
+          </div>
+        </div>
+
+        <div class="col-lg-6">
+          <div class="bg-white p-4 rounded-4 shadow-sm border">
+            <h5 class="fw-bold text-dark mb-3"><i class="fa-solid fa-kit-medical text-danger me-2"></i> Quick Emergency Action Steps</h5>
+            
+            <div class="mb-3">
+              <strong class="text-dark d-block">Knocked-Out Tooth:</strong>
+              <small class="text-muted">Do not touch the tooth root. Gently rinse with milk or water, place it back in the socket or store in a glass of cold milk, and reach our clinic within 60 minutes for replantation.</small>
+            </div>
+
+            <div class="mb-3">
+              <strong class="text-dark d-block">Severe Throbbing Toothache:</strong>
+              <small class="text-muted">Rinse warm salt water, gently floss to clear food debris, and apply a cold compress to the outside cheek. Avoid aspirin directly on the gums.</small>
+            </div>
+
+            <div>
+              <strong class="text-dark d-block">Chipped / Broken Crown:</strong>
+              <small class="text-muted">Save any broken fragments. Keep the area clean and avoid chewing on that side. We can mill a replacement CEREC crown same-day.</small>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= SITE FOOTER ================= -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="row g-4">
+        
+        <div class="col-lg-4 col-md-6">
+          <div class="brand-logo mb-3">
+            <div class="logo-icon-wrap">
+              <i class="fa-solid fa-tooth"></i>
+            </div>
+            <div class="brand-text">
+              <span class="brand-name text-white">Smile<span class="text-primary">Care</span></span>
+              <span class="brand-tagline">Advanced Dental & Aesthetics</span>
+            </div>
+          </div>
+          <p class="text-muted pe-lg-4">
+            Smile Care is a distinguished dental clinic blending surgical excellence, pain-free technologies, and boutique patient comfort for lifetime oral health and aesthetic radiance.
+          </p>
+          <div class="social-links-top mt-3">
+            <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+            <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          </div>
+        </div>
+
+        <div class="col-lg-2 col-md-6 col-6">
+          <h4 class="footer-widget-title">Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="index.html"><i class="fa-solid fa-chevron-right text-primary"></i> Home</a></li>
+            <li><a href="about.html"><i class="fa-solid fa-chevron-right text-primary"></i> About Our Clinic</a></li>
+            <li><a href="services.html"><i class="fa-solid fa-chevron-right text-primary"></i> Treatments</a></li>
+            <li><a href="doctors.html"><i class="fa-solid fa-chevron-right text-primary"></i> Specialists</a></li>
+            <li><a href="contact.html"><i class="fa-solid fa-chevron-right text-primary"></i> Contact & Map</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-3 col-md-6 col-6">
+          <h4 class="footer-widget-title">Treatments</h4>
+          <ul class="footer-links">
+            <li><a href="services.html"><i class="fa-solid fa-chevron-right text-primary"></i> Porcelain Veneers</a></li>
+            <li><a href="services.html"><i class="fa-solid fa-chevron-right text-primary"></i> Guided Implants</a></li>
+            <li><a href="services.html"><i class="fa-solid fa-chevron-right text-primary"></i> Invisalign® Clear</a></li>
+            <li><a href="services.html"><i class="fa-solid fa-chevron-right text-primary"></i> Zoom Whitening</a></li>
+            <li><a href="services.html"><i class="fa-solid fa-chevron-right text-primary"></i> Root Canal Endodontics</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-3 col-md-6">
+          <h4 class="footer-widget-title">Contact & Location</h4>
+          <div class="footer-contact-item">
+            <i class="fa-solid fa-location-dot"></i>
+            <span>450 Beverly Hills Medical Plaza, Suite 400, Los Angeles, CA</span>
+          </div>
+          <div class="footer-contact-item">
+            <i class="fa-solid fa-phone"></i>
+            <span>+1 (800) 555-SMILE / (310) 555-0199</span>
+          </div>
+          <div class="footer-contact-item">
+            <i class="fa-solid fa-clock"></i>
+            <span>Mon - Sat: 8:00 AM - 7:00 PM<br>Sunday: Emergency On-Call</span>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="footer-bottom d-flex flex-column flex-md-row justify-content-between align-items-center">
+        <p class="mb-md-0 text-muted">© 2026 Smile Care Dental Clinic. All Rights Reserved. Designed with Clinical Precision.</p>
+        <div class="d-flex gap-3">
+          <a href="#" class="text-muted small">Privacy Policy</a>
+          <a href="#" class="text-muted small">Terms of Service</a>
+          <a href="#" class="text-muted small">HIPAA Compliance</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ================= FLOATING ACTION BUTTONS ================= -->
+  <div class="floating-actions">
+    <a href="https://wa.me/18005557645" target="_blank" class="float-btn float-whatsapp" title="Chat on WhatsApp" aria-label="WhatsApp Chat">
+      <i class="fa-brands fa-whatsapp"></i>
+    </a>
+    <button class="float-btn float-top" title="Back to top" aria-label="Back to Top">
+      <i class="fa-solid fa-arrow-up"></i>
+    </button>
+  </div>
+
+  <!-- ================= APPOINTMENT MODAL ================= -->
+  <div class="modal fade modal-custom" id="appointmentModal" tabindex="-1" aria-labelledby="appointmentModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content">
+        <div class="modal-header">
+          <div>
+            <h5 class="modal-title" id="appointmentModalLabel"><i class="fa-solid fa-calendar-check text-info me-2"></i> Book Your Dental Appointment</h5>
+            <small class="text-white-50">Reserve your priority consultation with our dental team</small>
+          </div>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <form class="appointment-form" id="contactModalAppointmentForm">
+            <div class="row g-3">
+              <div class="col-md-6">
+                <label class="form-label">Full Name *</label>
+                <div class="input-group">
+                  <span class="input-group-text"><i class="fa-regular fa-user"></i></span>
+                  <input type="text" class="form-control" name="patient_name" placeholder="John Doe" required>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <label class="form-label">Phone Number *</label>
+                <div class="input-group">
+                  <span class="input-group-text"><i class="fa-solid fa-phone"></i></span>
+                  <input type="tel" class="form-control" name="patient_phone" placeholder="+1 (555) 000-0000" required>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <label class="form-label">Email Address *</label>
+                <div class="input-group">
+                  <span class="input-group-text"><i class="fa-regular fa-envelope"></i></span>
+                  <input type="email" class="form-control" name="patient_email" placeholder="john@example.com" required>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <label class="form-label">Select Specialist</label>
+                <select class="form-select" name="doctor_choice" id="modalDoctorSelect">
+                  <option value="Any Specialist">Any Available Doctor</option>
+                  <option value="Dr. Alexander Sterling">Dr. Alexander Sterling (Implantologist)</option>
+                  <option value="Dr. Elena Vance">Dr. Elena Vance (Cosmetic Surgeon)</option>
+                  <option value="Dr. Marcus Thorne">Dr. Marcus Thorne (Orthodontist)</option>
+                  <option value="Dr. Sarah Jenkins">Dr. Sarah Jenkins (Pediatric Dentist)</option>
+                  <option value="Dr. David Chen">Dr. David Chen (Endodontist)</option>
+                  <option value="Dr. Rachel Adams">Dr. Rachel Adams (Oral Surgeon)</option>
+                </select>
+              </div>
+              <div class="col-md-6">
+                <label class="form-label">Treatment Type *</label>
+                <select class="form-select" name="service_choice" id="modalServiceSelect" required>
+                  <option value="General Consultation">General Checkup & Consultation</option>
+                  <option value="Porcelain Veneers">Porcelain Veneers / Smile Makeover</option>
+                  <option value="Dental Implants">Dental Implants (3D Guided)</option>
+                  <option value="Invisalign & Orthodontics">Invisalign® Clear Aligners</option>
+                  <option value="Teeth Whitening">Zoom Laser Teeth Whitening</option>
+                  <option value="CEREC Same-Day Crowns">CEREC Same-Day Ceramic Crowns</option>
+                  <option value="Root Canal Therapy">Root Canal / Endodontics</option>
+                  <option value="Wisdom Teeth & Oral Surgery">Wisdom Teeth & Oral Surgery</option>
+                  <option value="Emergency Dental Pain">Urgent Emergency Dental Pain</option>
+                </select>
+              </div>
+              <div class="col-md-6">
+                <label class="form-label">Preferred Date *</label>
+                <input type="date" class="form-control" name="preferred_date" id="modalDateSelect" min="2026-11-03" required>
+              </div>
+              <div class="col-12">
+                <label class="form-label">Preferred Time Window</label>
+                <div class="row g-2">
+                  <div class="col-4">
+                    <button type="button" class="time-slot-btn active">08:00 AM - 11:30 AM</button>
+                  </div>
+                  <div class="col-4">
+                    <button type="button" class="time-slot-btn">12:00 PM - 03:30 PM</button>
+                  </div>
+                  <div class="col-4">
+                    <button type="button" class="time-slot-btn">04:00 PM - 07:00 PM</button>
+                  </div>
+                </div>
+                <input type="hidden" name="time_slot" id="selectedTimeSlot" value="08:00 AM - 11:30 AM">
+              </div>
+              <div class="col-12">
+                <label class="form-label">Special Notes / Goals</label>
+                <textarea class="form-control" name="patient_notes" rows="2" placeholder="Tell us about your expectations..."></textarea>
+              </div>
+              <div class="col-12 text-end pt-2">
+                <button type="button" class="btn btn-secondary-white me-2" data-bs-dismiss="modal">Cancel</button>
+                <button type="submit" class="btn btn-primary-gradient px-4">
+                  <i class="fa-solid fa-check"></i> Confirm Reservation
+                </button>
+              </div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= SUCCESS CONFIRMATION MODAL ================= -->
+  <div class="modal fade modal-custom" id="successConfirmationModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content text-center p-4">
+        <div class="modal-body">
+          <div class="mb-3">
+            <div class="badge-icon-circ bg-success text-white mx-auto" style="width: 72px; height: 72px; font-size: 2rem;">
+              <i class="fa-solid fa-check"></i>
+            </div>
+          </div>
+          <h3 class="fw-bold text-dark mb-2">Appointment Reserved!</h3>
+          <p class="text-muted">
+            Thank you, <strong id="confPatientName" class="text-dark">Patient</strong>! Your dental consultation with <strong id="confDoctorName" class="text-dark">Specialist</strong> on <strong id="confDate" class="text-dark">Date</strong> has been received.
+          </p>
+          <div class="bg-light p-3 rounded-3 mb-4 text-start small">
+            <div class="d-flex justify-content-between mb-1">
+              <span class="text-muted">Status:</span>
+              <span class="badge bg-success">Confirmed</span>
+            </div>
+            <div class="d-flex justify-content-between mb-1">
+              <span class="text-muted">Location:</span>
+              <span class="fw-bold">Beverly Hills Medical Plaza</span>
+            </div>
+            <div class="d-flex justify-content-between">
+              <span class="text-muted">Coordinator Contact:</span>
+              <span class="fw-bold">+1 (800) 555-SMILE</span>
+            </div>
+          </div>
+          <button type="button" class="btn btn-primary-gradient w-100" data-bs-dismiss="modal">Done & Return</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- Main Script -->
+  <script src="js/main.js"></script>
+</body>
+</html>
